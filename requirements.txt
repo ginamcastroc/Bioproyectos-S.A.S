@@ -1,0 +1,42 @@
+# Core dependencies
+Python==3.11
+numpy==1.24.3
+pandas==2.0.3
+scipy==1.11.1
+
+# Database
+sqlalchemy==2.0.19
+psycopg2-binary==2.9.6
+alembic==1.11.1
+
+# API
+fastapi==0.100.0
+uvicorn==0.23.2
+pydantic==2.1.1
+
+# Dashboard
+streamlit==1.27.1
+plotly==5.16.1
+altair==5.0.1
+
+# Data validation
+marshmallow==3.19.0
+
+# Testing
+pytest==7.4.0
+pytest-cov==4.1.0
+pytest-asyncio==0.21.1
+
+# Utilities
+python-dotenv==1.0.0
+requests==2.31.0
+python-dateutil==2.8.2
+
+# Logging
+loguru==0.7.0
+
+# Code quality
+black==23.7.0
+flake8==6.0.0
+isort==5.12.0
+mypy==1.4.1
